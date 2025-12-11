@@ -1,0 +1,11 @@
+04_learning/
+├─ wikipedia_speedrunner/
+│  ├─ __init__.py
+│  ├─ config.py
+│  ├─ wikipedia_helpers.py
+│  ├─ embeddings.py
+│  ├─ scoring.py
+│  ├─ search.py
+│  └─ main.py
+├─ requirements.txt
+└─ README.md
